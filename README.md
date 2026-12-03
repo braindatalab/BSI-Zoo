@@ -82,17 +82,16 @@ Check the docstrings in the `bsi_zoo` modules for detailed parameter description
 
 If you use this package or any parts of this code in your research, please cite our work:
 
-> Negi, A., Haufe, S., Gramfort, A., & Hashemi, A. (2025). How forgiving are M/EEG inverse solutions to noise level misspecification? An excursion into the BSI-Zoo. *bioRxiv*. [https://www.biorxiv.org/content/10.1101/2025.03.12.642831v1.abstract](https://www.biorxiv.org/content/10.1101/2025.03.12.642831v1.abstract)
+> Negi, A., Haufe, S., Gramfort, A., & Hashemi, A. (2025). How forgiving are M/EEG inverse solutions to noise level misspecification? An excursion into the BSI-Zoo. *IEEE Transactions on Biomedical Engineering*. [https://ieeexplore.ieee.org/abstract/document/11617322](https://ieeexplore.ieee.org/abstract/document/11617322)
 
 BibTeX:
-```bibtex
-@article{negi2025forgiving,
+```
+@article{negi2026forgiving,
   title={How forgiving are M/EEG inverse solutions to noise level misspecification? An excursion into the BSI-Zoo},
   author={Negi, Anuja and Haufe, Stefan and Gramfort, Alexandre and Hashemi, Ali},
-  journal={bioRxiv},
-  pages={2025--03},
-  year={2025},
-  publisher={Cold Spring Harbor Laboratory}
+  journal={IEEE Transactions on Biomedical Engineering},
+  year={2026},
+  publisher={IEEE}
 }
 ```
 
